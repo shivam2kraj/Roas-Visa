@@ -5,15 +5,17 @@ export interface SidebarItem {
 }
 
 export const SidebarMenu: SidebarItem[] = [
-  { label: "Dashboard", path: "/" },
+  { label: "Dashboard", path: "/dashboard" },
 
   // Students Parent
   {
     label: "Students",
     children: [
       { label: "Add New Student", path: "/students/add" },
+      // {label: "Create Student", path: "/students/add-student"},
       { label: "View All Students", path: "/students/list-student" },
       { label: "Application Status", path: "/students/application-status" },
+      {label: "Student Dasboard", path: "students/dashboard-student"}
     ],
   },
 
@@ -21,6 +23,7 @@ export const SidebarMenu: SidebarItem[] = [
   {
     label: "Universities",
     children: [
+      {label: "Add University", path: "/universities/add-university"},
       { label: "Partner Universities", path: "/universities/partner" },
       { label: "Commission Details", path: "/universities/commission-details" },
       { label: "Application Fees", path: "/universities/application-fee" },
@@ -50,9 +53,9 @@ export const SidebarMenu: SidebarItem[] = [
   {
     label: "Reports",
     children: [
-      { label: "Country-wise Data", path: "/reports/country-wise" },
-      { label: "Acceptance Rate", path: "/reports/acceptance-rate" },
-      { label: "Counsellor Performance", path: "/reports/counsellor-performance" },
+      { label: "Country-wise Data", path: "/report/countrywise" },
+      { label: "Acceptance Rate", path: "/report/acceptance" },
+      { label: "Counsellor Performance", path: "/report/counsellor-performance" },
     ],
   },
 

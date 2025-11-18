@@ -1,5 +1,5 @@
 import React from "react";
-import DocumentsTabs from "../documents/DocumentsTabs";
+// import DocumentsTabs from "../documents/DocumentsTabs";
 import RequiredDocuments from "../documents/RequiredDocuments";
 import VerificationNotes from "../documents/VerificationNotes";
 import UploadedFiles from "../documents/UploadedFiles";
@@ -13,9 +13,9 @@ const DocumentsPage: React.FC = () => {
       <AddStudentTabs active={4} />
       {/* <DocumentsHeader /> */}
 
-      <div className="mt-6">
+      {/* <div className="mt-6">
         <DocumentsTabs active="Documents" />
-      </div>
+      </div> */}
 
       {/* ---------- RESPONSIVE GRID ---------- */}
       <div

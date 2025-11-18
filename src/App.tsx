@@ -17,6 +17,13 @@ import PendingFilesPage from "./components/pages/PendingFilesPage";
 import CommissionTrackingPage from "./components/pages/CommissionTrackingPage";
 import InstallmentSchedulePage from "./components/pages/InstallmentSchedulePage";
 import ReceivedPendingPage from "./components/pages/ReceivedPendingPage";
+import CountryWiseReportPages from "./components/pages/CountryWiseReportPages";
+import ReportsOverviewPage from "./components/pages/ReportsOverviewPage";
+import ReportsCounsellorPerformancePage from "./components/pages/ReportsCounsellorPerformancePage";
+import StudentSummaryPage from "./components/pages/StudentSummaryPage";
+import UniversitiesPage from "./components/pages/UniversitiesPage";
+import CreateStudentPages from "./components/pages/CreateStudentPages";
+import StudentsDashboardPage from "./components/pages/StudentsDashboardPage";
 
 function App() {
   return (
@@ -41,6 +48,14 @@ function App() {
           <Route path="payment/commission" element={<CommissionTrackingPage />} />
           <Route path="payment/installment-schedule" element={<InstallmentSchedulePage />} />
           <Route path="payment/pending-received" element={<ReceivedPendingPage />} />
+          <Route path="report/countrywise" element={<CountryWiseReportPages />} />
+          <Route path="report/acceptance" element={<ReportsOverviewPage />} />
+          <Route path="report/counsellor-performance" element={<ReportsCounsellorPerformancePage />} />
+          <Route path="dashboard" element={<StudentSummaryPage />} />
+          <Route path="universities/add-university" element={<UniversitiesPage />} />
+          <Route path="students/add-student" element={<CreateStudentPages />} />
+          <Route path="students/dashboard-student" element={<StudentsDashboardPage />} />
+
 
         </Route>
       </Routes>
